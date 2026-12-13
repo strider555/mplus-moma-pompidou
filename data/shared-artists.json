@@ -9,7 +9,7 @@
    "MoMA counts count records where the artist is a discrete component of the Artist field; records credited only to a firm name are not attributed to the individuals.",
    "MoMA entries such as \"(follower of) X\" normalise to X; their records count toward X.",
    "One normalised key, \"constant\", is excluded as ambiguous: the Pompidou data holds two different artists under that name (Constant Nieuwenhuys, 1920-2005, and Joseph Constantinovski, 1892-1969). Constant Nieuwenhuys is very likely held by M+ and/or MoMA too, but cannot be matched automatically.",
-   "M+ counts are records in M+ pulse.json (19,051 records); the M+ maker-page link is available only for the 665 artists in museum-index.json — the rest link to M+ collection search.",
+   "M+ counts are records in M+ pulse.json (19,051 records); the M+ maker-page link is available only for the 665 artists in museum-index.json — the rest link to the plain M+ collection page, because the M+ site does not apply a ?q= query on load.",
    "Pompidou has no verifiable artist-page URL pattern (the Pompidou explorer itself offers no artist link), so Pompidou entries link to one representative work instead.",
    "Counts are collection records, not distinct works (see comparison-3way.json counting caveat)."
   ],
@@ -59,8 +59,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ludwig%20Mies%20van%20der%20Rohe",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7166",
@@ -90,8 +90,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Man%20Ray",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3716",
@@ -121,8 +121,8 @@
    "nationality": "Spanish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Pablo%20Picasso",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4609",
@@ -152,8 +152,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Jean%20Prouv%C3%A9",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7982",
@@ -183,8 +183,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=George%20Maciunas",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/21398",
@@ -276,8 +276,8 @@
    "nationality": "France",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Bernard%20Tschumi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7056",
@@ -307,8 +307,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Andy%20Warhol",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6246",
@@ -338,8 +338,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Henri%20Cartier-Bresson",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/1000",
@@ -462,8 +462,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Le%20Corbusier",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3426",
@@ -589,8 +589,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Nathalie%20Du%20Pasquier",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48069",
@@ -620,8 +620,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kiki%20Smith",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5486",
@@ -683,8 +683,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Lawrence%20Weiner",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6288",
@@ -714,8 +714,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Mieko%20Shiomi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5403",
@@ -807,8 +807,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yoko%20Ono",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4410",
@@ -838,8 +838,8 @@
    "nationality": "Polish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hans%20Bellmer",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/452",
@@ -900,8 +900,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Dennis%20Oppenheim",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4415",
@@ -962,8 +962,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Eleanor%20Antin",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8183",
@@ -993,8 +993,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yayoi%20Kusama",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3315",
@@ -1024,8 +1024,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Charlotte%20Perriand",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4564",
@@ -1055,8 +1055,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Dan%20Graham",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2281",
@@ -1117,8 +1117,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Gordon%20Matta-Clark",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6636",
@@ -1148,8 +1148,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=On%20Kawara",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3030",
@@ -1210,8 +1210,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Martha%20Rosler",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6832",
@@ -1272,8 +1272,8 @@
    "nationality": "Italian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Aldo%20Rossi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7661",
@@ -1303,8 +1303,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Fujimoto%20Sou",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48095",
@@ -1335,8 +1335,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Takako%20Saito",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5117",
@@ -1366,8 +1366,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=James%20Lee%20Byars",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/902",
@@ -1397,8 +1397,8 @@
    "nationality": "Mexican",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Gabriel%20Orozco",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7461",
@@ -1428,8 +1428,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Georges%20Hugnet",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2755",
@@ -1522,8 +1522,8 @@
    "nationality": "Italian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Michele%20De%20Lucchi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48066",
@@ -1584,8 +1584,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Marina%20Abramovi%C4%87",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/26439",
@@ -1615,8 +1615,8 @@
    "nationality": "Israeli",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ron%20Arad",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8428",
@@ -1646,8 +1646,8 @@
    "nationality": "Finnish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Alvar%20Aalto",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34",
@@ -1677,8 +1677,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Andr%C3%A9%20Breton",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/768",
@@ -1708,8 +1708,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Carolee%20Schneemann",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7712",
@@ -1739,8 +1739,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Harun%20Farocki",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/30905",
@@ -1770,8 +1770,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shigeko%20Kubota",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3277",
@@ -1801,8 +1801,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Jasper%20Morrison",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7980",
@@ -1832,8 +1832,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Walasse%20Ting",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5881",
@@ -1863,8 +1863,8 @@
    "nationality": "Italian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Mario%20Bellini",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/451",
@@ -1894,8 +1894,8 @@
    "nationality": "Brazilian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Vik%20Muniz",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7818",
@@ -1957,8 +1957,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Peter%20Moore",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/37006",
@@ -1988,8 +1988,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kurokawa%20Kisho",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6967",
@@ -2051,8 +2051,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Steven%20Holl",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2702",
@@ -2082,8 +2082,8 @@
    "nationality": "Thai",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Rirkrit%20Tiravanija",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7479",
@@ -2176,8 +2176,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Igarashi%20Takenobu",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2797",
@@ -2271,8 +2271,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Thomas%20Struth",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7825",
@@ -2302,8 +2302,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ana%20Mendieta",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3924",
@@ -2333,8 +2333,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Joan%20Jonas",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2930",
@@ -2364,8 +2364,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Mona%20Hatoum",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7447",
@@ -2489,8 +2489,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Bill%20Viola",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7898",
@@ -2520,8 +2520,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Mako%20Idemitsu",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/26369",
@@ -2551,8 +2551,8 @@
    "nationality": "Dutch",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hella%20Jongerius",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7584",
@@ -2582,8 +2582,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Eric%20Baudelaire",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48121",
@@ -2613,8 +2613,8 @@
    "nationality": "Brazilian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Oscar%20Niemeyer",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8103",
@@ -2644,8 +2644,8 @@
    "nationality": "Finnish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tapio%20Wirkkala",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6409",
@@ -2675,8 +2675,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sato%20Koichi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5173",
@@ -2707,8 +2707,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Paul%20Chan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/26867",
@@ -2738,8 +2738,8 @@
    "nationality": "Brazilian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Lina%20Bo%20Bardi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/44188",
@@ -2769,8 +2769,8 @@
    "nationality": "Dutch",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Marcel%20Wanders",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7588",
@@ -2800,8 +2800,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Mark%20Bradford",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/33393",
@@ -2831,8 +2831,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Lee%20Ufan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6835",
@@ -2862,8 +2862,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Michael%20Graves",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2308",
@@ -2893,8 +2893,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Andreas%20Gursky",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7806",
@@ -3017,8 +3017,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Eikoh%20Hosoe",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2735",
@@ -3079,8 +3079,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yoshioka%20Tokujin",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/24697",
@@ -3111,8 +3111,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Cai%20Guo-Qiang",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8073",
@@ -3142,8 +3142,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Dara%20Birnbaum",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34389",
@@ -3173,8 +3173,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Martine%20Bedin",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48050",
@@ -3298,8 +3298,8 @@
    "nationality": "Swiss",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Pierre%20Jeanneret",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2899",
@@ -3329,8 +3329,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tetsumi%20Kudo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3281",
@@ -3391,8 +3391,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Awazu%20Kiyoshi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/254",
@@ -3423,8 +3423,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Walter%20Gropius",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2359",
@@ -3485,8 +3485,8 @@
    "nationality": "Chilean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Alfredo%20Jaar",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7477",
@@ -3516,8 +3516,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Etel%20Adnan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47462",
@@ -3547,8 +3547,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hayakawa%20Yoshio",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2553",
@@ -3579,8 +3579,8 @@
    "nationality": "Danish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Danh%20Vo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/38141",
@@ -3610,8 +3610,8 @@
    "nationality": "Tunisian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Nadia%20Kaabi-Linke",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/39659",
@@ -3641,8 +3641,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Raymond%20Loewy",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/9768",
@@ -3672,8 +3672,8 @@
    "nationality": "Italian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Alessandro%20Mendini",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3925",
@@ -3703,8 +3703,8 @@
    "nationality": "Thai",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Apichatpong%20Weerasethakul",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/42736",
@@ -3797,8 +3797,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Fukasawa%20Naoto",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/27904",
@@ -3829,8 +3829,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Jud%20Yalkut",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34863",
@@ -3860,8 +3860,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Rasheed%20Araeen",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/74933",
@@ -3891,8 +3891,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Takashi%20Murakami",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8480",
@@ -3984,8 +3984,8 @@
    "nationality": "Spanish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Jos%C3%A9%20Mar%C3%ADa%20Sicilia",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5413",
@@ -4046,8 +4046,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Cecil%20Beaton",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/417",
@@ -4077,8 +4077,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Isaac%20Julien",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34532",
@@ -4108,8 +4108,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=James%20Dyson",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/26152",
@@ -4139,8 +4139,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=nendo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/32998",
@@ -4170,8 +4170,8 @@
    "nationality": "Iranian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shirazeh%20Houshiary",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/22724",
@@ -4263,8 +4263,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Matsunaga%20Shin",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3840",
@@ -4357,8 +4357,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Dominique%20Gonzalez-Foerster",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/30917",
@@ -4419,8 +4419,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Miyake%20Issey",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/21439",
@@ -4451,8 +4451,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yasumasa%20Morimura",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7631",
@@ -4482,8 +4482,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Paul%20Pfeiffer",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/26441",
@@ -4513,8 +4513,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Satyendra%20Pakhal%C3%A9",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/139528",
@@ -4544,8 +4544,8 @@
    "nationality": "Mexican",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Abraham%20Cruzvillegas",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/40921",
@@ -4575,8 +4575,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Cui%20Jie",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/70804",
@@ -4606,8 +4606,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Aoba%20Masuteru",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7283",
@@ -4638,8 +4638,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ha%20Chong-Hyun",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47861",
@@ -4669,8 +4669,8 @@
    "nationality": "Irish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=John%20Gerrard",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47582",
@@ -4700,8 +4700,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kishio%20Suga",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/41951",
@@ -4731,8 +4731,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Murakami%20Sabur%C5%8D",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/38991",
@@ -4763,8 +4763,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shiraga%20Kazuo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/38972",
@@ -4795,8 +4795,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tishan%20Hsu",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/133262",
@@ -4826,8 +4826,8 @@
    "nationality": "Dutch",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Aernout%20Mik",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/35252",
@@ -4857,8 +4857,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Amar%20Kanwar",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/35340",
@@ -4888,8 +4888,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Katherine%20S.%20Dreier",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/16479",
@@ -4919,8 +4919,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Park%20Seo-Bo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48621",
@@ -4950,8 +4950,8 @@
    "nationality": "Thai",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Pinaree%20Sanpitak",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/139245",
@@ -4981,8 +4981,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Simon%20Fujiwara",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/40568",
@@ -5012,8 +5012,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tanabe%20Reiko",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4174",
@@ -5044,8 +5044,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tino%20Sehgal",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34742",
@@ -5144,8 +5144,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sou%20Fujimoto%20Architects",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48094",
@@ -5167,8 +5167,8 @@
    "nationality": "Swiss",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Herzog%20%26%20de%20Meuron",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7567",
@@ -5260,8 +5260,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Nick%20Mauss",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/28708",
@@ -5283,8 +5283,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Takamatsu%20Jiro",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5785",
@@ -5330,8 +5330,8 @@
    "nationality": "Egyptian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Wael%20Shawky",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/41664",
@@ -5493,8 +5493,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Lebbeus%20Woods",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/26299",
@@ -5609,8 +5609,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shahzia%20Sikander",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8197",
@@ -5632,8 +5632,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Katsuhiro%20Yamaguchi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/35538",
@@ -5678,8 +5678,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Wang%20Shu",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/133356",
@@ -5701,8 +5701,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Charles%20Atlas",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/31211",
@@ -5770,8 +5770,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Charles%20Henri%20Ford",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/37964",
@@ -5839,8 +5839,8 @@
    "nationality": "Dutch",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Iwan%20Baan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/37776",
@@ -5885,8 +5885,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Siah%20Armajani",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/219",
@@ -5908,8 +5908,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ikko%20Narahara",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2803",
@@ -5932,8 +5932,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kitadai%20Shozo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3120",
@@ -6002,8 +6002,8 @@
    "nationality": "German",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Christian%20Jankowski",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/35977",
@@ -6048,8 +6048,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Zhang%20Ke",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/70011",
@@ -6094,8 +6094,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Julian%20Opie",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8126",
@@ -6117,8 +6117,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sarah%20Sze",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7962",
@@ -6140,8 +6140,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hidai%20Nankoku",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2632",
@@ -6164,8 +6164,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=John%20Maeda",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/30299",
@@ -6187,8 +6187,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Anwar%20Jalal%20Shemza",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/136494",
@@ -6210,8 +6210,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=David%20Hare",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2504",
@@ -6233,8 +6233,8 @@
    "nationality": "Canadian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ken%20Lum",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/23016",
@@ -6302,8 +6302,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yamaguchi%20Harumi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6482",
@@ -6326,8 +6326,8 @@
    "nationality": "Taiwanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hsiao%20Chin",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6877",
@@ -6350,8 +6350,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Isamu%20Kenmochi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3059",
@@ -6373,8 +6373,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Martin%20Wong",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7094",
@@ -6396,8 +6396,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sugiura%20Kohei",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8106",
@@ -6420,8 +6420,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Vivan%20Sundaram",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/138493",
@@ -6443,8 +6443,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yamashiro%20Ryuichi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6487",
@@ -6467,8 +6467,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Drawing%20Architecture%20Studio",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/132773",
@@ -6490,8 +6490,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kazuko%20Miyamoto",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/3034",
@@ -6513,8 +6513,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kono%20Takashi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47464",
@@ -6537,8 +6537,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kurita%20Shigetaka",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/48624",
@@ -6607,8 +6607,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Steven%20Holl%20Architects",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7609",
@@ -6630,8 +6630,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Do%20Ho%20Suh",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8198",
@@ -6676,8 +6676,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Iwao%20Yamawaki",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/24578",
@@ -6699,8 +6699,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Nakamura%20Makoto",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4212",
@@ -6723,8 +6723,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sorayama%20Hajime",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/22591",
@@ -6770,8 +6770,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=GK%20Design%20Group",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/27009",
@@ -6793,8 +6793,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ian%20Cheng",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/49573",
@@ -6816,8 +6816,8 @@
    "nationality": "Singaporean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ming%20Wong",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/131860",
@@ -6839,8 +6839,8 @@
    "nationality": "Thai",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Navin%20Rawanchaikul",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/31016",
@@ -6862,8 +6862,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Okamoto%20Shigeo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4388",
@@ -6886,8 +6886,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Okanoue%20Toshiko",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/36607",
@@ -6910,8 +6910,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Toyo%20Ito%20%26%20Associates%2C%20Architects",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8987",
@@ -6933,8 +6933,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yamazaki%20Tsuruko",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/131958",
@@ -6957,8 +6957,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Barbara%20Buckner",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34819",
@@ -6980,8 +6980,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Beatrice%20Wood",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/27127",
@@ -7003,8 +7003,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Herman%20Miller%2C%20Inc.",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/9789",
@@ -7026,8 +7026,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kenji%20Ekuan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/27007",
@@ -7049,8 +7049,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Li%20Ming",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/67762",
@@ -7095,8 +7095,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Miyajima%20Tatsuo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/27186",
@@ -7119,8 +7119,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ohtake%20Shinro",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/4385",
@@ -7143,8 +7143,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Phyllis%20Baldino",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/34892",
@@ -7166,8 +7166,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Saito%20Makoto",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8409",
@@ -7190,8 +7190,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Toda%20Masatoshi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5890",
@@ -7214,8 +7214,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Wu%20Tsang",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47104",
@@ -7260,8 +7260,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Arnold%20Rosenberg",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47283",
@@ -7283,8 +7283,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=CAMP",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/132336",
@@ -7306,8 +7306,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Casio%20Computer%20Co.%2C%20Ltd",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/10278",
@@ -7329,8 +7329,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Chung%20Chang-Sup",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/68033",
@@ -7376,8 +7376,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Itoh%20Kenji",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2842",
@@ -7400,8 +7400,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kamijyo%20Takahisa",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/2975",
@@ -7424,8 +7424,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Li%20Binyuan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/74165",
@@ -7447,8 +7447,8 @@
    "nationality": "Swiss",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Nicolas%20Party",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/69642",
@@ -7470,8 +7470,8 @@
    "nationality": "Filipino",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Pacita%20Abad",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/136102",
@@ -7493,8 +7493,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Robert%20Lebel",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/13634",
@@ -7516,8 +7516,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Teruya%20Yuken",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/28833",
@@ -7540,8 +7540,8 @@
    "nationality": "Italian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Arturo%20Schwarz",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/10191",
@@ -7563,8 +7563,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Avery%20Singer",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/49622",
@@ -7586,8 +7586,8 @@
    "nationality": "South African",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Candice%20Breitz",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/37615",
@@ -7609,8 +7609,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Choi%20Byung%20Hoon",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/49535",
@@ -7632,8 +7632,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Christian%20Zervos",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/11348",
@@ -7655,8 +7655,8 @@
    "nationality": "Filipino",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=David%20Medalla",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/72375",
@@ -7678,8 +7678,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kazuhide%20Takahama",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/5782",
@@ -7702,8 +7702,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Meiro%20Koizumi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/42628",
@@ -7725,8 +7725,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Michael%20Joo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/8278",
@@ -7748,8 +7748,8 @@
    "nationality": "Chinese-American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=OPEN%20Architecture",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/132774",
@@ -7771,8 +7771,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Park%20Hyunki",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/74199",
@@ -7817,8 +7817,8 @@
    "nationality": "Vietnamese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=The%20Propeller%20Group",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/47102",
@@ -7840,8 +7840,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tom%20Dixon",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/7938",
@@ -7863,8 +7863,8 @@
    "nationality": "Brazilian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tomie%20Ohtake",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/137106",
@@ -7886,8 +7886,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Victor%20Obsatz",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/134330",
@@ -7932,8 +7932,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yagi%20Kazuo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/6478",
@@ -7956,8 +7956,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yuya%20Ushida",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/41033",
@@ -7979,8 +7979,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kikkoman%20Corporation",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/27008",
@@ -8002,8 +8002,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Studio%20Swine",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "moma": {
      "url": "https://www.moma.org/artists/131527",
@@ -8078,8 +8078,8 @@
    "nationality": "French",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Denise%20Bellon",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/denise-bellon-fabrication-de-poterie-artisanale-valauris-150000000393129",
@@ -8103,8 +8103,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ban%20Shigeru",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/shigeru-ban-maquette-150000000037476",
@@ -8154,8 +8154,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Matsutani%20Takesada",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/takesada-matsutani-resistance-pressure-150000001813504",
@@ -8255,8 +8255,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kiyonori%20Kikutake",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/kiyonori-kikutake-perspective-d-ensemble-150000000076257",
@@ -8280,8 +8280,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Len%20Lye",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/len-lye-tusalava-150000000020572",
@@ -8330,8 +8330,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ryuji%20Miyamoto",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/ryuji-miyamoto-cardboard-houses-tokyo-20-avril-1994-150000000044202",
@@ -8405,8 +8405,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Fujimori%20Terunobu",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/terunobu-fujimori-maquette-150000001269905",
@@ -8456,8 +8456,8 @@
    "nationality": "Dutch",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Bas%20Princen",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/bas-princen-national-pavilion-v-150000002725937",
@@ -8531,8 +8531,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Krishna%20Reddy",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/krishna-reddy-between-the-many-and-the-one-entre-le-multiple-et-l-unique-150000003134404",
@@ -8556,8 +8556,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Louis%20Kahn",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/louis-kahn-city-tower-philadelphie-150000000035828",
@@ -8656,8 +8656,8 @@
    "nationality": "British",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Antony%20Gormley",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/antony-gormley-drawn-from-life-ii-londres-150000000018810",
@@ -8681,8 +8681,8 @@
    "nationality": "Italian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Matteo%20Thun",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/matteo-thun-montre-rara-avis-150000000032988",
@@ -8731,8 +8731,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tange%20Kenzo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/kenzo-tange-maquette-de-rendu-150000000035336",
@@ -8807,8 +8807,8 @@
    "nationality": "Spanish",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=%C3%81lvaro%20Catal%C3%A1n%20de%20Oc%C3%B3n",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/alvaro-catalan-de-ocon-lampe-pet-lamp-chile-150000001616025",
@@ -8832,8 +8832,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Bill%20Copley",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/bill-copley-william-nelson-copley-dit-my-little-chicadee-150000000026171",
@@ -8882,8 +8882,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Fong%20Chung-Ray",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/chung-ray-fong-painting-1971-11-150000002060321",
@@ -8907,8 +8907,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Tiger%20Tateishi%20%28Tateishi%20Koichi%29",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/tiger-tateishi-under-construction-en-construction-150000000017853",
@@ -8932,8 +8932,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Chuang%20Che",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/che-chuang-sans-titre-150000002060310",
@@ -8958,8 +8958,8 @@
    "nationality": "Egyptian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hassan%20Khan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/hassan-khan-purple-creature-stuffed-with-bleeding-eyes-150000002128773",
@@ -9008,8 +9008,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Katsui%20Mitsuo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/mitsuo-katsui-affiche-tradition-et-nouvelles-techniques-22-octobre-15-novembre-1984-150000001577305",
@@ -9034,8 +9034,8 @@
    "nationality": "Filipino",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Maria%20Taniguchi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/maria-taniguchi-mies-421-150000002377943",
@@ -9059,8 +9059,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Peggy%20Ahwesh",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/peggy-ahwesh-the-color-of-love-150000000043684",
@@ -9084,8 +9084,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shimabuku",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/shimabuku-catching-octopus-with-self-made-ceramic-pots-150000000769859",
@@ -9109,8 +9109,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Theresa%20Hak%20Kyung%20Cha",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/theresa-hak-kyung-cha-mouth-to-mouth-150000000462203",
@@ -9234,8 +9234,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Asaba%20Katsumi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/katsumi-asaba-affiche-tradition-et-nouvelles-techniques-22-octobre-15-novembre-1984-150000001577303",
@@ -9260,8 +9260,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Atul%20Dodiya",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/atul-dodiya-charu-150000000769821",
@@ -9335,8 +9335,8 @@
    "nationality": "Emirati",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hassan%20Sharif",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/hassan-sharif-cardboard-glue-150000000808100",
@@ -9385,8 +9385,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kimiyo%20Mishima",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/kimiyo-mishima-printed-pipes-75-150000002130194",
@@ -9410,8 +9410,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sakakura%20Junzo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/junzo-sakakura-chaise-longue-lounge-chair-modele-5016-150000001171961",
@@ -9436,8 +9436,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shen%20Yuan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/yuan-shen-superfluity-superfluite-150000002073779",
@@ -9462,8 +9462,8 @@
    "nationality": "Cambodian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Sopheap%20Pich",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/sopheap-pich-barren-land-150000000808106",
@@ -9487,8 +9487,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Wang%20Bing",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/wang-bing-l-homme-sans-nom-150000001039593",
@@ -9564,8 +9564,8 @@
    "nationality": "Belgian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Chantal%20Akerman",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/chantal-akerman-l-homme-a-la-valise-150000000035773",
@@ -9614,8 +9614,8 @@
    "nationality": "Indonesian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Fiona%20Tan",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/fiona-tan-ascent-150000002013707",
@@ -9639,8 +9639,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hao%20Jingban",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/hao-jingban-an-afternoon-ball-150000001759156",
@@ -9664,8 +9664,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kawamata%20Tadashi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/tadashi-kawamata-tree-hut-in-pompidou-150000000676366",
@@ -9690,8 +9690,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Ken%20Knowlton",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/ken-knowlton-leon-harmon-computer-nude-studies-in-perception-i-nu-par-ordinateur-etudes-sur-la-perception-i-150000002865131",
@@ -9715,8 +9715,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kidokoro%20Ubunji",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/ubunji-kidokoro-fauteuil-150000001800105",
@@ -9741,8 +9741,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Koki%20Tanaka",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/koki-tanaka-of-walking-in-unknown-150000001625438",
@@ -9766,8 +9766,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Kwon%20Young-woo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/young-woo-kwon-sans-titre-150000001929691",
@@ -9791,8 +9791,8 @@
    "nationality": "Portuguese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Leonor%20Antunes",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/leonor-antunes-discrepancies-with-x-2-150000001625351",
@@ -9866,8 +9866,8 @@
    "nationality": "Indonesian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Melati%20Suryodarmo",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/melati-suryodarmo-eins-und-eins-150000002466008",
@@ -9891,8 +9891,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Nabuqi",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/nabuqi-the-doubtful-site-engulfing-and-radiating-shape-150000002855189",
@@ -9916,8 +9916,8 @@
    "nationality": "Thai",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Pratchaya%20Phinthong",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/pratchaya-phinthong-who-will-guard-the-guards-themselves-150000001273765",
@@ -9941,8 +9941,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shen%20Xin",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/shen-xin-solar-wheels-150000002859757",
@@ -10066,8 +10066,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yanobe%20Kenji",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/kenji-yanobe-emergency-escape-pod-e-e-pod-1-pod-d-evacuation-d-urgence-e-e-pod-1-150000001741396",
@@ -10092,8 +10092,8 @@
    "nationality": "Taiwanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yuan%20Jai",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/yuan-jai-charge-150000001927273",
@@ -10117,8 +10117,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hao%20Liang",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/hao-liang-from-xian-to-gui-de-l-immortel-au-fantome-150000001313699",
@@ -10142,8 +10142,8 @@
    "nationality": "Taiwanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Hsu%20Che-Yu",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/hsu-che-yu-no-news-from-home-150000001980552",
@@ -10167,8 +10167,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Jitish%20Kallat",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/jitish-kallat-baggage-claim-150000001379758",
@@ -10192,8 +10192,8 @@
    "nationality": "Japanese-Vietnamese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Jun%20Nguyen-Hatsushiba",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/jun-nguyen-hatsushiba-memorial-project-nha-trang-vietnam-towards-the-complex-for-the-courageous-the-curious-and-the-cowards-150000000043118",
@@ -10217,8 +10217,8 @@
    "nationality": "American",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Loie%20Hollowell",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/loie-hollowell-split-orbs-in-brown-green-crimson-and-purple-150000002270948",
@@ -10242,8 +10242,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Miao%20Ying",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/miao-ying-problematic-gifs-no-problem-at-all-150000002865077",
@@ -10267,8 +10267,8 @@
    "nationality": "South Korean",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Mire%20Lee",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/mire-lee-ophelia-150000002503372",
@@ -10292,8 +10292,8 @@
    "nationality": "Indian",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Shilpa%20Gupta",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/shilpa-gupta-untitled-150000001082997",
@@ -10317,8 +10317,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=U.G.%20Sato",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/u-g-sato-affiche-freedom-150000001582735",
@@ -10342,8 +10342,8 @@
    "nationality": "Japanese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Yuko%20Mohri",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/yuko-mohri-parade-150000001741605",
@@ -10367,8 +10367,8 @@
    "nationality": "Chinese",
    "links": {
     "mplus": {
-     "url": "https://www.mplus.org.hk/en/collection/?q=Zhang%20Ding",
-     "kind": "collection search"
+     "url": "https://www.mplus.org.hk/en/collection/",
+     "kind": "collection"
     },
     "pompidou": {
      "url": "https://collection.centrepompidou.fr/artworks/zhang-ding-installation-audiovisuelle-boxing-1-2-150000003343419",

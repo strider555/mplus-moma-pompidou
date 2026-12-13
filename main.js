@@ -41,7 +41,7 @@ function artistRow(e) {
 Promise.all([
   load('data/alliance.json?v=1'),
   load('data/comparison-3way.json?v=1'),
-  load('data/shared-artists.json?v=1'),
+  load('data/shared-artists.json?v=2'),
 ]).then(([al, comp, shared]) => {
   /* --- timeline --- */
   document.getElementById('timeline-list').innerHTML = al.timeline.map(t =>
@@ -151,10 +151,11 @@ Promise.all([
   }).join('');
 
   /* --- data as of --- */
+  const src = comp.meta.sources;
   document.getElementById('data-as-of').innerHTML =
-    '<li><strong>M+</strong> — ' + esc(comp.meta.mplus_source) + '</li>' +
-    '<li><strong>MoMA</strong> — ' + esc(comp.meta.moma_source) + '</li>' +
-    '<li><strong>Centre Pompidou</strong> — ' + esc(comp.meta.pompidou_source) + '</li>';
+    '<li><strong>M+</strong> — ' + esc(src.mplus.dataset) + ' — data as of ' + esc(src.mplus.data_as_of) + '</li>' +
+    '<li><strong>MoMA</strong> — ' + esc(src.moma.dataset) + ' — data as of ' + esc(src.moma.data_as_of) + '</li>' +
+    '<li><strong>Centre Pompidou</strong> — ' + esc(src.pompidou.dataset) + ' — data as of ' + esc(src.pompidou.data_as_of) + '</li>';
 }).catch(err => {
   document.querySelector('main').insertAdjacentHTML('afterbegin',
     '<div class="callout warn"><strong>Data failed to load:</strong> ' + esc(err.message) +
