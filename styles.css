@@ -1,0 +1,146 @@
+/* M+ · MoMA · Centre Pompidou hub — visual language follows the M+ Collection Explorer:
+   dark background, gold accents, static tables and bars. No images anywhere. */
+:root {
+  --bg: #0d1117;
+  --panel: #161b22;
+  --panel-2: #1c2330;
+  --line: #2c3542;
+  --text: #e6e1d8;
+  --muted: #9aa4b2;
+  --gold: #e6a817;
+  --gold-dim: #b98a12;
+  --teal: #4ecdc4;
+  --coral: #ff6b6b;
+  --link: #7fb3e8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Helvetica Neue", Helvetica, Arial, "Noto Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2, h3 { line-height: 1.3; margin: 0 0 0.5em; }
+h2 {
+  font-size: 1.45em;
+  color: var(--gold);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.35em;
+  margin-top: 2.2em;
+}
+h3 { font-size: 1.1em; margin-top: 1.6em; color: var(--text); }
+p { margin: 0.6em 0; }
+.muted { color: var(--muted); font-size: 0.9em; }
+.small { font-size: 0.88em; }
+
+header.site {
+  padding: 2.6em 1.2em 2em;
+  text-align: center;
+  border-bottom: 3px solid var(--gold);
+}
+header.site .kicker {
+  color: var(--gold);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  margin-bottom: 0.8em;
+}
+header.site h1 { font-size: 2em; margin-bottom: 0.25em; }
+header.site h1 .sep { color: var(--gold); padding: 0 0.15em; }
+header.site .sub { color: var(--muted); max-width: 640px; margin: 0.4em auto 0; }
+header.site .dateline { color: var(--muted); font-size: 0.85em; margin-top: 1em; }
+
+nav.toc {
+  display: flex; flex-wrap: wrap; gap: 0.4em 1.2em; justify-content: center;
+  padding: 0.8em 1em; background: var(--panel); border-bottom: 1px solid var(--line);
+  font-size: 0.9em; position: sticky; top: 0; z-index: 10;
+}
+nav.toc a { color: var(--text); }
+nav.toc a:hover { color: var(--gold); }
+
+main { max-width: 980px; margin: 0 auto; padding: 0 1.2em 3em; }
+section { margin-top: 0.5em; }
+
+.facts {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 1.2em 0;
+}
+.fact { background: var(--panel); padding: 1em 1.1em; }
+.fact .n { font-size: 1.5em; color: var(--gold); font-weight: 700; }
+.fact .l { color: var(--muted); font-size: 0.88em; }
+
+.cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1em; margin: 1.2em 0;
+}
+.card {
+  background: var(--panel); border: 1px solid var(--line);
+  border-top: 3px solid var(--gold); padding: 1.2em 1.3em;
+}
+.card h3 { margin-top: 0; font-size: 1.35em; }
+.card h3 .founded { color: var(--muted); font-size: 0.65em; font-weight: 400; }
+.card .counts { font-size: 1.05em; margin: 0.5em 0; }
+.card .counts b { color: var(--gold); }
+.card .links a { display: inline-block; margin: 0.3em 0.9em 0.3em 0; }
+
+.timeline { list-style: none; padding: 0; margin: 1em 0; }
+.timeline li {
+  padding: 0.55em 0 0.55em 1em; border-left: 2px solid var(--gold);
+  margin-left: 0.4em; position: relative;
+}
+.timeline li::before {
+  content: ""; position: absolute; left: -6px; top: 1.05em;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--gold);
+}
+.timeline .d { color: var(--gold); font-weight: 700; margin-right: 0.5em; white-space: nowrap; }
+
+table.data { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95em; }
+table.data th, table.data td {
+  border: 1px solid var(--line); padding: 0.45em 0.7em; text-align: right;
+}
+table.data th:first-child, table.data td:first-child { text-align: left; }
+table.data thead th { background: var(--panel-2); color: var(--gold); }
+table.data tbody tr:nth-child(even) { background: var(--panel); }
+table.data td.num { font-variant-numeric: tabular-nums; }
+table.data tr.total td { font-weight: 700; border-top: 2px solid var(--gold); }
+table.data td.mplus-col { color: var(--gold); }
+
+.bar-row { display: grid; grid-template-columns: 150px 1fr 90px; gap: 0.6em; align-items: center; margin: 0.45em 0; }
+.bar-row .lbl { text-align: right; }
+.bar-row .num { text-align: right; font-variant-numeric: tabular-nums; }
+.bar-track { background: var(--panel); height: 18px; }
+.bar-fill { height: 18px; background: var(--gold); }
+.bar-fill.moma { background: var(--teal); }
+.bar-fill.pomp { background: var(--coral); }
+
+.callout {
+  background: var(--panel); border-left: 3px solid var(--gold);
+  padding: 0.9em 1.1em; margin: 1.1em 0;
+}
+.callout.warn { border-left-color: var(--coral); }
+
+.three-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2em; }
+details { background: var(--panel); border: 1px solid var(--line); padding: 0.7em 1em; margin: 0.8em 0; }
+details summary { cursor: pointer; color: var(--gold); font-weight: 700; }
+details summary:hover { text-decoration: underline; }
+
+ul.tight { padding-left: 1.3em; }
+ul.tight li { margin: 0.35em 0; }
+
+footer.site {
+  border-top: 1px solid var(--line); padding: 1.6em 1.2em 2.2em;
+  color: var(--muted); font-size: 0.88em; text-align: center;
+}
+footer.site p { max-width: 720px; margin: 0.5em auto; }
+
+@media (max-width: 640px) {
+  header.site h1 { font-size: 1.5em; }
+  .bar-row { grid-template-columns: 100px 1fr 70px; }
+  table.data { font-size: 0.85em; }
+  table.data th, table.data td { padding: 0.35em 0.45em; }
+}
